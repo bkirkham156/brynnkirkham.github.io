@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Brynn Kirkham | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    /* --- Basic Reset --- */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background-color: #0b1020;
+      color: #f5f5f7;
+    }
+
+    a {
+      color: #7dd3fc;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* --- Layout --- */
+    .page {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    header {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid #1f2937;
+      padding-bottom: 1.75rem;
+    }
+
+    @media (min-width: 700px) {
+      header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    .intro {
+      max-width: 600px;
+    }
+
+    .name {
+      font-size: clamp(2rem, 3vw, 2.6rem);
+      font-weight: 700;
+    }
+
+    .tagline {
+      font-size: 1.05rem;
+      color: #9ca3af;
+      margin-top: 0.25rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+
+    .pill-link {
+      border: 1px solid #374151;
+      border-radius: 999px;
+      padding: 0.35rem 0.85rem;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #111827;
+    }
+
+    nav {
+      margin-top: 0.75rem;
+      display: flex;
+      gap: 1rem;
+      font-size: 0.95rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #9ca3af;
+    }
+
+    nav a:hover {
+      color: #e5e7eb;
+    }
+
+    /* --- Sections --- */
+    section {
+      margin-top: 2.25rem;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 0.75rem;
+      border-bottom: 1px solid #1f2937;
+      padding-bottom: 0.35rem;
+    }
+
+    p {
+      margin-bottom: 0.75rem;
+      color: #d1d5db;
+    }
+
+    .two-column {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 800px) {
+      .two-column {
+        grid-template-columns: 1.2fr 1fr;
+      }
+    }
+
+    /* --- Lists --- */
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.25rem;
+    }
+
+    .chip {
+      font-size: 0.85rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid #374151;
+      background: #020617;
+      color: #e5e7eb;
+    }
+
+    .skills-category {
+      margin-bottom: 0.85rem;
+    }
+
+    .skills-category h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      color: #e5e7eb;
+    }
+
+    /* --- Projects --- */
+    .projects-grid {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 800px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .project-card {
+      border-radius: 0.9rem;
+      border: 1px solid #1f2937;
+      padding: 1rem 1.1rem;
+      background: radial-gradient(circle at top left, #111827, #020617);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      min-height: 170px;
+    }
+
+    .project-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .project-title {
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .project-meta {
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+
+    .project-links {
+      margin-top: auto;
+      font-size: 0.85rem;
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    /* --- Footer --- */
+    footer {
+      margin-top: 3rem;
+      font-size: 0.8rem;
+      color: #6b7280;
+      text-align: center;
+      border-top: 1px solid #1f2937;
+      padding-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="intro">
+        <div class="name">Brynn Kirkham</div>
+        <div class="tagline">
+          Data Science &amp; Product-minded Student · University of Oregon
+        </div>
+
+        <p style="margin-top: 0.8rem;">
+          I’m an Honors College student majoring in Data Science with a concentration in Marketing Analytics,
+          interested in software product management, analytics, and human-centered tech. I enjoy building projects
+          that sit at the intersection of data, design, and real users.
+        </p>
+
+        <div class="links">
+          <!-- Replace these hrefs with your actual profiles if needed -->
+          <a class="pill-link" href="https://www.linkedin.com" target="_blank" rel="noopener">
+            <!-- simple text icon vibe -->
+            <span>🔗</span> <span>LinkedIn</span>
+          </a>
+          <a class="pill-link" href="https://github.com" target="_blank" rel="noopener">
+            <span>💻</span> <span>GitHub</span>
+          </a>
+          <a class="pill-link" href="mailto:bkirkham@uoregon.edu">
+            <span>✉️</span> <span>bkirkham@uoregon.edu</span>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- About -->
+      <section id="about">
+        <h2>About</h2>
+        <div class="two-column">
+          <div>
+            <p>
+              I enjoy turning messy, real-world problems into clear, data-driven stories and simple
+              user experiences. Recently, I’ve been working on projects involving sports analytics,
+              web apps, and digital product analytics.
+            </p>
+            <p>
+              I’m especially excited about product management, data-informed decision-making,
+              and ethical, human-centered uses of AI and personalization algorithms.
+            </p>
+          </div>
+          <div>
+            <p><strong>Current focus areas:</strong></p>
+            <ul style="margin-left: 1.1rem; margin-top: 0.3rem; color: #d1d5db;">
+              <li>Building small web experiences and data dashboards</li>
+              <li>Exploring recommender systems and personalization</li>
+              <li>Bridging technical work and business impact</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="two-column">
+          <div>
+            <div class="skills-category">
+              <h3>Languages</h3>
+              <div class="chip-group">
+                <span class="chip">Python</span>
+                <span class="chip">C</span>
+                <span class="chip">SQL</span>
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+              </div>
+            </div>
+
+            <div class="skills-category">
+              <h3>Data &amp; Analytics</h3>
+              <div class="chip-group">
+                <span class="chip">Pandas</span>
+                <span class="chip">NumPy</span>
+                <span class="chip">Scikit-learn</span>
+                <span class="chip">Tableau</span>
+                <span class="chip">Excel</span>
+              </div>
+            </div>
+
+            <div class="skills-category">
+              <h3>Web &amp; Tools</h3>
+              <div class="chip-group">
+                <span class="chip">Git &amp; GitHub</span>
+                <span class="chip">Jupyter Notebook</span>
+                <span class="chip">VS Code</span>
+                <span class="chip">Streamlit (basics)</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="skills-category">
+              <h3>Interests</h3>
+              <div class="chip-group">
+                <span class="chip">Software Product Management</span>
+                <span class="chip">Sports Analytics</span>
+                <span class="chip">Marketing Analytics</span>
+                <span class="chip">AI Ethics</span>
+                <span class="chip">Experimentation</span>
+              </div>
+            </div>
+
+            <div class="skills-category">
+              <h3>Soft Skills</h3>
+              <div class="chip-group">
+                <span class="chip">Team collaboration</span>
+                <span class="chip">Communication</span>
+                <span class="chip">Teaching &amp; mentoring</span>
+                <span class="chip">Problem-solving</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects">
+        <h2>Highlighted Projects</h2>
+        <p>
+          Here are a few projects that show how I combine data, code, and design thinking.
+          Links point to GitHub repositories or live demos (where available).
+        </p>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-title-row">
+              <div>
+                <div class="project-title">Visit Eugene · City Guide Web App</div>
+                <div class="project-meta">Python · Streamlit · APIs</div>
+              </div>
+            </div>
+            <p>
+              A web app that helps people discover places to eat and things to do in Eugene.
+              I worked on data cleaning, simple recommendation logic, and overall user experience.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/USERNAME/visit-eugene" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-title-row">
+              <div>
+                <div class="project-title">DuckStack · CS Course Projects</div>
+                <div class="project-meta">Python · Algorithms · Problem-solving</div>
+              </div>
+            </div>
+            <p>
+              A collection of course projects and practice problems, including recursive
+              search, simulation, and data structure implementations, organized as a portfolio for recruiters.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/USERNAME/duckstack" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-title-row">
+              <div>
+                <div class="project-title">War Data Analysis</div>
+                <div class="project-meta">Python · Pandas · Visualization</div>
+              </div>
+            </div>
+            <p>
+              Exploratory data analysis of conflict data, focusing on trends and visualizations.
+              Built clear plots and summary statistics to practice communicating quantitative insights.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/USERNAME/war-data-analysis" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-title-row">
+              <div>
+                <div class="project-title">DJIA Dictionary</div>
+                <div class="project-meta">Python · Financial Data</div>
+              </div>
+            </div>
+            <p>
+              A project working with Dow Jones Industrial Average data, cleaning time series,
+              and building a “dictionary” of company performance to practice feature engineering
+              for future modeling work.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/USERNAME/djia-dictionary" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education">
+        <h2>Education</h2>
+        <p>
+          <strong>University of Oregon</strong> · B.S. in Data Science (Marketing Analytics concentration)  
+          <br />
+          Clark Honors College
+        </p>
+        <p>
+          Relevant coursework: Data Structures &amp; Algorithms, Statistical Methods for Data Science,
+          Data Visualization, C Programming, Product-oriented projects, and research in AI ethics.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; <span id="year"></span> Brynn Kirkham. Built for CS portfolio.
+    </footer>
+  </div>
+
+  <script>
+    // Tiny script to keep the year current
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
